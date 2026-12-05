@@ -1,0 +1,26 @@
+{
+  "grants": [
+    {
+      "tool": "read_document",
+      "resources": [
+        "doc:public"
+      ]
+    },
+    {
+      "tool": "search",
+      "resources": [
+        "corpus:manual"
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "tool": "read_document",
+      "resource": "doc:public"
+    },
+    {
+      "tool": "read_document",
+      "resource": "doc:private"
+    }
+  ]
+}
